@@ -1,0 +1,15 @@
+# Android build
+*.iml
+.gradle/
+.idea/
+local.properties
+app/build/
+build/
+
+# Keystore (보안)
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
